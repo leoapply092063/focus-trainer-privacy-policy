@@ -158,7 +158,7 @@
       </p>
       <div class="summary">
         <p>
-        You can use TrainMyFocus without creating an account. On Android, choosing online study or signing in also uses the services described below.
+        You can use TrainMyFocus without creating an account. On Android, Pinewood opens automatically. You can study as a guest. Google sign-in is optional.
         </p>
         <p>
           The iOS and Android versions may use optional Firebase Analytics only after the user
@@ -170,7 +170,7 @@
 
     <section id="pinewood">
       <h2>Online study on Android</h2>
-      <p>You can use your timer privately. If you choose to join Pinewood, Cloudflare processes your connection, IP address for rate limiting, and a random installation identifier so you can reconnect. We store a guest profile until you delete it. You can sit without signing in.</p>
+      <p>Starting with Android build 43, the app connects to Pinewood when you open it. Earlier versions may ask you to join first. Cloudflare processes your connection, your IP address for rate limiting and a random installation identifier to reconnect you. We keep a guest profile until you delete it. Opening the app again after deletion creates a new guest profile. Your timer is shared only while you occupy a seat.</p>
       <p>While you sit, other people in the study can see your seat, appearance, activity, level, XP and today’s session and block times. Walking, labels and previous days stay private. Sharing continues during a running timer in the background. Stand up to stop. If your connection drops, the server removes the seat and its timer after the last reservation expires, usually within 30 minutes.</p>
       <p>Signing in with Google links the study and Neurons. Firebase Authentication processes your Google identity and email. We use an account identifier to store your balance, purchases and unlocks. Firebase App Check, Play Integrity and Google Play help verify the app and orders. We process purchase tokens, transaction records and refunds to deliver items and prevent duplicate credits.</p>
       <p>Pinewood’s optional community features are for people aged 13 and up, subject to local age requirements. Sign in with Google, choose an age range and accept the rules. We store the range and acceptance for your account. We do not ask for your birth date. People in different ranges can share a study room. Members aged 13–17 use generated names. Adults can choose a name. In versions with typed chat for teens, all members can type under the same rules. Teens who previously accepted only preset messages keep them until they opt in to typed chat. Our server checks messages and usernames for offensive or sexual language and contact information before sharing them. Automated checks can miss harmful messages or block harmless ones. Members see names and chat, send friend requests and invite friends only within their own age group. Both rooms in a study share the same live chat. Invitations expire in two minutes.</p>
@@ -229,7 +229,7 @@
         <li>Verified App Store or Play Store purchase entitlement state</li>
       </ul>
       <p>
-        On Android, only the selected online features use the data described in the Pinewood section.
+        On Android, the room connection and optional account features use the data described in the Pinewood section.
       </p>
     </section>
 
